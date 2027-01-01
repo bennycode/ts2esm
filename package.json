@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@inquirer/core": "^12.0.3",
-    "@inquirer/prompts": "^8.7.2",
+    "@inquirer/prompts": "^10.0.3",
     "@types/jju": "^1.4.5",
     "@types/json-diff": "^1.0.3",
     "jju": "^1.4.0",
